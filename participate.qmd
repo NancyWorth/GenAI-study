@@ -1,0 +1,25 @@
+---
+title: "Participate in the Study"
+---
+
+## Who Can Participate
+You may be eligible if you:
+
+- Are 18 years or older
+- Live in Ontario
+- [Add any additional inclusion criteria]
+
+## What Participation Involves
+- **Format:** [e.g., 30-minute online survey / 1-hour campus session]
+- **Remuneration:** [e.g., $20 e-gift card]
+- **Voluntary:** Participation is completely voluntary and you may withdraw at any time.
+
+## How to Join
+Click below to review the Information-Consent Letter and complete our screening questionnaire:
+
+[**Complete the Screening Survey (Qualtrics)**](https://qualtrics.com)
+
+::: {.callout-note}
+## Ethics Clearance
+This study has been reviewed and received ethics clearance through a University of Waterloo Research Ethics Board (REB #[XXXX]). If you have questions for the Board, contact the Office of Research Ethics at [reb@uwaterloo.ca](mailto:reb@uwaterloo.ca).
+:::
