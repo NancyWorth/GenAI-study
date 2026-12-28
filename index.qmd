@@ -1,0 +1,21 @@
+---
+title: "Project Title"
+subtitle: "Department of [Your Department], University of Waterloo"
+---
+
+::: {.callout-tip}
+## Currently Recruiting Participants
+We are looking for eligible participants for our study. [Check eligibility and sign up](participate.qmd)
+:::
+
+## About the Project
+Write 1–2 plain-language paragraphs explaining why this research matters and what your team is studying.
+
+## Research Goals
+- Goal 1
+- Goal 2
+
+## Research Team & Funding
+- **Principal Investigator:** Prof. [Name], University of Waterloo
+- **Contact:** [project@uwaterloo.ca](mailto:project@uwaterloo.ca)
+- **Funding:** Supported by [NSERC / SSHRC / CIHR / CFI].
