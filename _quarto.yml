@@ -1,0 +1,16 @@
+project:
+  type: website
+
+website:
+  title: "Project Name | University of Waterloo"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Project Background
+      - href: participate.qmd
+        text: Participate
+
+format:
+  html:
+    theme: cosmo
+    toc: true
